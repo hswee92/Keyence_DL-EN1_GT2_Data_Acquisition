@@ -1,0 +1,6 @@
+*.log
+*.cmd
+/.venv/
+/Data/
+/Logs/
+/Code/*.log
